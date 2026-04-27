@@ -1,0 +1,45 @@
+# Where outputs go
+outdir: path/to/results/dir # CHANGE THIS
+# Input samplesheet
+input: path/to/samplesheet.csv # CHANGE THIS
+
+# Read availability
+longread: true
+ONT_lr: false
+ONT_lr_ultralong: false
+shortread: false
+PacBioHifi_lr: true # KEEP TRUE IF PACBIO HIFI
+
+# Assembly choices
+flye: false
+canu: false
+hifiasm: true # TRUE IF HIFIASM
+masurca: false
+redundans: false
+
+# Polishing 
+medaka_polish: false
+racon_polish: false
+polca: false
+pilon: false
+
+purge: false 
+ragtag_scaffold: false
+blobtools_visualization: false
+minimap2: false
+
+# QC
+busco: false
+compleasm: true
+compleasm_lineage: "your_closest_lineage" # CHANGE THIS
+
+# Genome size for your organism
+manual_genome_size: "2300000000" # CHANGE THIS
+
+# Contamination databases (optional)
+kraken_db: null 
+kraken_pb: false 
+
+# Other
+summary_txt_file: false
+kmer_num: 21 # MAYBE CHANGE THIS IF ASSEMBLY BE LOOKING WEIRD 

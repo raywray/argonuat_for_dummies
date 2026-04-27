@@ -1,0 +1,2 @@
+sample,fastq_1,fastq_2,single_end,read_type
+my_sample_pb,path/to/my_sample_pb.fastq.gz,,TRUE,pb
