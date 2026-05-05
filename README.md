@@ -53,6 +53,7 @@ cat nxf_cache.tar.gz.part.* > nxf_cache.tar.gz
 tar -xzf nxf_cache.tar.gz
 ```
 This will recreate the nxf_apptainer_cache/ directory containing all required container images.
+
 4. Create your input files (these can be put straight in the `argonaut-for-dummies` dir OR exist elsewhere)
 5. Start a `tmux` session so that the pipeline won't stop if you close your machine (install if you don't have tmux)
     ```{bash}
